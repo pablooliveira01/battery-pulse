@@ -1,0 +1,66 @@
+name: "Bug Report"
+description: "Report an unexpected behavior on your Amazfit watch or inside the Zepp App."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Battery Pulse**!
+        Before submitting, please check the [FAQ](https://github.com/pablooliveira01/battery-pulse/blob/main/docs/FAQ.md) for common Android/iOS background setup tips.
+  - type: input
+    id: watch_model
+    attributes:
+      label: "Amazfit Watch Model"
+      description: "Exact smartwatch model (see docs/COMPATIBILITY.md)."
+      placeholder: "e.g., Amazfit Balance / T-Rex 3 / Bip 6 / Active Max"
+    validations:
+      required: true
+  - type: input
+    id: zepp_os
+    attributes:
+      label: "Zepp OS & Battery Pulse Version"
+      placeholder: "e.g., Zepp OS 4.0 · Battery Pulse v1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: phone_os
+    attributes:
+      label: "Phone Operating System"
+      options:
+        - "Android"
+        - "iOS"
+    validations:
+      required: true
+  - type: input
+    id: phone_model
+    attributes:
+      label: "Phone Brand / Model & Zepp App Version"
+      placeholder: "e.g., Samsung Galaxy S24 (Android 15) · Zepp App 9.x"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: "What happened?"
+      description: "Describe the bug clearly and what you expected to happen instead."
+      placeholder: "Explain the issue step by step..."
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Diagnostics Summary (Optional — Sanitized)"
+      description: "You can paste the snapshot from Zepp App → Diagnostics (never include private webhook URLs or tokens)."
+      placeholder: "Service status, next alarm, queue length, or relevant snippet from the Diagnostics tab..."
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Pre-submission Checklist"
+      options:
+        - label: "I checked the FAQ and verified background permissions are granted on my watch and phone."
+          required: true
+        - label: "I removed any private webhook URLs, tokens, or personal credentials from my report."
+          required: true

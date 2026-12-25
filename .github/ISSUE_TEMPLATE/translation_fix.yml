@@ -1,0 +1,65 @@
+name: "Translation Fix / Improvement"
+description: "Report a typo, awkward phrasing, or text clipping in any of the 22 supported languages."
+title: "[i18n]: "
+labels: ["i18n", "documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Battery Pulse supports **22 official Zepp OS languages** across both the watch and the Zepp App. Native speaker feedback is always welcome!
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Language / Locale"
+      options:
+        - "en-US (English)"
+        - "pt-BR (Português - Brasil)"
+        - "pt-PT (Português - Portugal)"
+        - "es-ES (Español)"
+        - "fr-FR (Français)"
+        - "de-DE (Deutsch)"
+        - "it-IT (Italiano)"
+        - "nl-NL (Nederlands)"
+        - "sv-SE (Svenska)"
+        - "pl-PL (Polski)"
+        - "cs-CZ (Čeština)"
+        - "ro-RO (Română)"
+        - "hu-HU (Magyar)"
+        - "tr-TR (Türkçe)"
+        - "ru-RU (Русский)"
+        - "uk-UA (Українська)"
+        - "zh-CN (简体中文)"
+        - "zh-TW (繁體中文)"
+        - "ja-JP (日本語)"
+        - "ko-KR (한국어)"
+        - "id-ID (Bahasa Indonesia)"
+        - "vi-VN (Tiếng Việt)"
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: "Where does the text appear?"
+      options:
+        - "Watch App (Tab 1 / Tab 2 / Sync HUD)"
+        - "Zepp App — Dashboard"
+        - "Zepp App — Settings"
+        - "Zepp App — Diagnostics"
+        - "Store Listing / Documentation"
+    validations:
+      required: true
+  - type: textarea
+    id: current_text
+    attributes:
+      label: "Current Text"
+      placeholder: "Paste or type the text currently shown in the app..."
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_text
+    attributes:
+      label: "Suggested Improvement"
+      description: "Please keep watch labels short so they fit cleanly on compact 320px–360px screens."
+      placeholder: "Your suggested translation..."
+    validations:
+      required: true

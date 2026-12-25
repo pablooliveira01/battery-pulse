@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Frequently Asked Questions (FAQ)"
+    url: "https://github.com/pablooliveira01/battery-pulse/blob/main/docs/FAQ.md"
+    about: "Check common answers first (Android background permissions, 5x vs 3x sync, calibration, JSON/CSV export, AI prompt)."
+  - name: "Webhooks & Home Assistant / n8n Guide"
+    url: "https://github.com/pablooliveira01/battery-pulse/blob/main/docs/WEBHOOKS.md"
+    about: "HTTP JSON contract and ready-to-paste recipes for Home Assistant, n8n, and Grafana/InfluxDB."
+  - name: "Privacy Policy"
+    url: "https://github.com/pablooliveira01/battery-pulse/blob/main/PRIVACY.md"
+    about: "Full transparency on Zepp OS permissions, local-first storage, and zero-cloud architecture."

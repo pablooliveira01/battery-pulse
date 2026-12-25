@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Battery Pulse — Local-First Battery Telemetry Engine for Zepp OS 3.0+">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040a12"/>
+      <stop offset="55%" stop-color="#071322"/>
+      <stop offset="100%" stop-color="#050e1a"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38e8ff"/>
+      <stop offset="100%" stop-color="#0094e6"/>
+    </linearGradient>
+    <linearGradient id="curveFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00d8ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00d8ff" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="chargeFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#132e46" stroke-width="0.7" stroke-opacity="0.38"/>
+    </pattern>
+  </defs>
+
+  <!-- Base card -->
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#bgGrad)" stroke="#163b58" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#grid)"/>
+
+  <!-- Top & bottom accent hairlines -->
+  <rect x="44" y="1" width="140" height="2.5" rx="1.25" fill="#00d8ff" fill-opacity="0.85"/>
+  <rect x="1016" y="256.5" width="140" height="2.5" rx="1.25" fill="#10b981" fill-opacity="0.75"/>
+
+  <!-- Left Radial Telemetry Emblem -->
+  <g transform="translate(128, 130)">
+    <circle cx="0" cy="0" r="76" fill="#00d8ff" fill-opacity="0.05"/>
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#14293d" stroke-width="8"/>
+    <!-- Outer soft glow arc + main 82% arc -->
+    <path d="M 0 -64 A 64 64 0 1 1 -58.4 -26.2" fill="none" stroke="#00d8ff" stroke-width="15" stroke-linecap="round" stroke-opacity="0.14"/>
+    <path d="M 0 -64 A 64 64 0 1 1 -58.4 -26.2" fill="none" stroke="url(#cyanGrad)" stroke-width="7.5" stroke-linecap="round"/>
+    <!-- Tip marker -->
+    <circle cx="-58.4" cy="-26.2" r="8" fill="#00d8ff" fill-opacity="0.25"/>
+    <circle cx="-58.4" cy="-26.2" r="4.2" fill="#38e8ff"/>
+    <circle cx="-58.4" cy="-26.2" r="1.8" fill="#ffffff"/>
+    <!-- Battery & ECG pulse icon -->
+    <rect x="-20" y="-32" width="40" height="64" rx="8" fill="#081625" stroke="#2eceff" stroke-width="2.2"/>
+    <rect x="-8" y="-38" width="16" height="6" rx="2.5" fill="#2eceff"/>
+    <path d="M -30 0 L -14 0 L -7 -16 L 1 18 L 9 -10 L 15 0 L 30 0" fill="none" stroke="#38e8ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Center Typography -->
+  <g transform="translate(242, 0)">
+    <rect x="0" y="54" width="176" height="24" rx="12" fill="#0a2a40" stroke="#16486b" stroke-width="1"/>
+    <circle cx="14" cy="66" r="3.5" fill="#10b981"/>
+    <text x="25" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#4ef2b8">ZEPP OS 3.0+ · v1.0.0</text>
+
+    <text x="0" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-0.8" fill="#f1f7ff">Battery <tspan fill="url(#cyanGrad)">Pulse</tspan></text>
+
+    <text x="2" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#9bb8d0">Local-first battery telemetry engine for Amazfit smartwatches</text>
+
+    <g transform="translate(2, 198)">
+      <text x="0" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.5" fill="#6a8fae">33 MODELS  ·  22 LANGUAGES  ·  ZERO CLOUD  ·  OPTIONAL WEBHOOKS</text>
+    </g>
+  </g>
+
+  <!-- Right Mini Telemetry Curve Preview -->
+  <g transform="translate(866, 48)">
+    <rect x="0" y="0" width="290" height="164" rx="14" fill="#050d17" fill-opacity="0.88" stroke="#132e46" stroke-width="1.2"/>
+    <text x="16" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" fill="#6a8fae">7D TELEMETRY</text>
+    <text x="274" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2eceff">11.4%/d · ~7d 4h</text>
+
+    <!-- Guide lines -->
+    <line x1="16" y1="52" x2="274" y2="52" stroke="#132e46" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="16" y1="96" x2="274" y2="96" stroke="#132e46" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="16" y1="140" x2="274" y2="140" stroke="#132e46" stroke-width="1"/>
+
+    <!-- Discharge 1 -->
+    <path d="M 16 66 L 56 84 L 94 106 L 116 118 L 116 140 L 16 140 Z" fill="url(#curveFill)"/>
+    <path d="M 16 66 L 56 84 L 94 106 L 116 118" fill="none" stroke="#00d8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Charge ramp -->
+    <path d="M 116 118 L 132 48 L 132 140 L 116 140 Z" fill="url(#chargeFill)"/>
+    <path d="M 116 118 L 132 48" fill="none" stroke="#10b981" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Discharge 2 -->
+    <path d="M 132 48 L 178 64 L 222 82 L 244 90 L 244 140 L 132 140 Z" fill="url(#curveFill)"/>
+    <path d="M 132 48 L 178 64 L 222 82 L 244 90" fill="none" stroke="#00d8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Forecast dashed -->
+    <path d="M 244 90 L 274 103" fill="none" stroke="#00d8ff" stroke-width="2" stroke-dasharray="4,4" stroke-opacity="0.72"/>
+    <!-- Active endpoint -->
+    <circle cx="244" cy="90" r="8" fill="#00d8ff" fill-opacity="0.22"/>
+    <circle cx="244" cy="90" r="4" fill="#00d8ff" stroke="#f1f7ff" stroke-width="1.4"/>
+  </g>
+</svg>

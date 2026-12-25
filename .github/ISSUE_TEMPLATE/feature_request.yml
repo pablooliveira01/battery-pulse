@@ -1,0 +1,44 @@
+name: "Feature Request / Integration"
+description: "Suggest a new analytics metric, chart improvement, or webhook integration recipe."
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **Battery Pulse** even more useful while keeping it lightweight and local-first? Tell us about it!
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Target Area"
+      options:
+        - "Watch App UI (Round / Square)"
+        - "Zepp App Dashboard & SVG Charts"
+        - "Alerts & Sync Schedule"
+        - "Webhooks & Integrations (Home Assistant / n8n / Grafana / Other)"
+        - "Documentation & Guides"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or Use Case"
+      description: "What workflow or insight are you trying to achieve?"
+      placeholder: "I would like to see..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed Solution"
+      description: "Describe how you envision this working."
+      placeholder: "A clear description of the feature or integration..."
+    validations:
+      required: true
+  - type: input
+    id: watch_model
+    attributes:
+      label: "Your Watch Model (Optional)"
+      placeholder: "e.g., Amazfit Balance 2 / Active 2 / GTS 4"
+    validations:
+      required: false
