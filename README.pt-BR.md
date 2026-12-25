@@ -1,9 +1,5 @@
 <div align="center">
   <img src="docs/assets/banner.svg" alt="Battery Pulse — Motor Local-First de Telemetria de Bateria para Zepp OS 3.0+" width="100%" />
-  <br /><br />
-  <img src="docs/assets/icon.png" alt="Ícone do Battery Pulse" width="88" height="88" />
-  <h1>Battery Pulse</h1>
-  <p><strong>Motor local-first de telemetria de bateria para smartwatches Zepp OS 3.0+.</strong></p>
 
   <p>
     <a href="README.md">English</a> &nbsp;|&nbsp; <strong>Português (Brasil)</strong>
