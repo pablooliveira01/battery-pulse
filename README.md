@@ -25,21 +25,23 @@ Purpose-built adaptive layouts spanning **33 Amazfit models** across **8 circula
 <div align="center">
   <table>
     <tr>
-      <td align="center">
-        <img src="docs/assets/en/round-tab1.png" alt="Round Watch — Tab 1: Battery Ring, 7D Chart & Autonomy" width="190" /><br />
-        <sub><strong>Round · Tab 1</strong><br />Live Ring, 7D Charge Ramps &amp; Autonomy</sub>
+      <td align="center" width="50%">
+        <img src="docs/assets/en/round-tab1.png" alt="Round Watch — Tab 1: Battery Ring, 7D Chart &amp; Autonomy" width="220" /><br />
+        <sub><strong>Round · Tab 1</strong><br />Live ring &amp; 7D chart</sub>
       </td>
-      <td align="center">
-        <img src="docs/assets/en/round-tab2.png" alt="Round Watch — Tab 2: Sleep vs Day & Last Cycles" width="190" /><br />
-        <sub><strong>Round · Tab 2</strong><br />Sleep vs. Day, Segmented Cycles &amp; Sync</sub>
+      <td align="center" width="50%">
+        <img src="docs/assets/en/round-tab2.png" alt="Round Watch — Tab 2: Sleep vs. Day &amp; Last Cycles" width="220" /><br />
+        <sub><strong>Round · Tab 2</strong><br />Sleep vs. Day &amp; cycles</sub>
       </td>
-      <td align="center">
-        <img src="docs/assets/en/square-tab1.png" alt="Square Watch — Tab 1: Clean 24H Trend & Drain Rate" width="190" /><br />
-        <sub><strong>Square · Tab 1</strong><br />Clean Layout, 24H Trend &amp; Drain Rate</sub>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="docs/assets/en/square-tab1.png" alt="Square Watch — Tab 1: 24H Trend &amp; Drain Rate" width="220" /><br />
+        <sub><strong>Square · Tab 1</strong><br />24H trend &amp; drain rate</sub>
       </td>
-      <td align="center">
-        <img src="docs/assets/en/square-tab2.png" alt="Square Watch — Tab 2: Details, Cycles & Sync Dock" width="190" /><br />
-        <sub><strong>Square · Tab 2</strong><br />Centered Cycles &amp; In-Place Sync Dock</sub>
+      <td align="center" width="50%">
+        <img src="docs/assets/en/square-tab2.png" alt="Square Watch — Tab 2: Cycles &amp; Sync Dock" width="220" /><br />
+        <sub><strong>Square · Tab 2</strong><br />Cycles &amp; in-place sync</sub>
       </td>
     </tr>
   </table>

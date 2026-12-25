@@ -25,21 +25,23 @@ Layouts adaptativos desenvolvidos especificamente para **33 modelos Amazfit** em
 <div align="center">
   <table>
     <tr>
-      <td align="center">
-        <img src="docs/assets/pt-br/round-tab1.png" alt="Relógio Redondo — Tab 1: Anel de Bateria, Gráfico 7D e Autonomia" width="190" /><br />
-        <sub><strong>Redondo · Tab 1</strong><br />Anel, Rampas de Carga 7D e Autonomia</sub>
+      <td align="center" width="50%">
+        <img src="docs/assets/pt-br/round-tab1.png" alt="Relógio Redondo — Tab 1: Anel de Bateria, Gráfico 7D e Autonomia" width="220" /><br />
+        <sub><strong>Redondo · Tab 1</strong><br />Anel vivo e gráfico 7D</sub>
       </td>
-      <td align="center">
-        <img src="docs/assets/pt-br/round-tab2.png" alt="Relógio Redondo — Tab 2: Sono vs Dia e Últimos Ciclos" width="190" /><br />
-        <sub><strong>Redondo · Tab 2</strong><br />Sono vs. Dia, Ciclos Segmentados e Sync</sub>
+      <td align="center" width="50%">
+        <img src="docs/assets/pt-br/round-tab2.png" alt="Relógio Redondo — Tab 2: Sono vs. Dia e Últimos Ciclos" width="220" /><br />
+        <sub><strong>Redondo · Tab 2</strong><br />Sono vs. Dia e ciclos</sub>
       </td>
-      <td align="center">
-        <img src="docs/assets/pt-br/square-tab1.png" alt="Relógio Quadrado — Tab 1: Tendência 24H e Taxa de Dreno" width="190" /><br />
-        <sub><strong>Quadrado · Tab 1</strong><br />Visual Limpo, Tendência 24H e Dreno</sub>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="docs/assets/pt-br/square-tab1.png" alt="Relógio Quadrado — Tab 1: Tendência 24H e Taxa de Dreno" width="220" /><br />
+        <sub><strong>Quadrado · Tab 1</strong><br />Tendência 24H e dreno</sub>
       </td>
-      <td align="center">
-        <img src="docs/assets/pt-br/square-tab2.png" alt="Relógio Quadrado — Tab 2: Detalhes, Ciclos e Dock de Sync" width="190" /><br />
-        <sub><strong>Quadrado · Tab 2</strong><br />Ciclos Centralizados e Sync In-Place</sub>
+      <td align="center" width="50%">
+        <img src="docs/assets/pt-br/square-tab2.png" alt="Relógio Quadrado — Tab 2: Ciclos e Dock de Sync" width="220" /><br />
+        <sub><strong>Quadrado · Tab 2</strong><br />Ciclos e sync in-place</sub>
       </td>
     </tr>
   </table>
